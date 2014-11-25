@@ -1,4 +1,4 @@
-What to record and how is something we should treat with nuance, and give ourselves a flexible framework for addressing. One way to do this is by bookending meetings with a quick group decision about how to share what's discussed. To aid that, here's a disambiguation of several types of note-taking.
+What to record and how is something we should treat with nuance, and give ourselves a flexible framework for addressing. One way to do this is by bookending meetings with a quick group decision about how to share what's discussed. To aid that, here's a disambiguation of several types of notetaking.
 
 ## Transcript
 
