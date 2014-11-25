@@ -1,0 +1,1 @@
+Welcome to the finance and administration wiki. This is a place to put resources, as well as odds and ends.
