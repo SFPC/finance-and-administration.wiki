@@ -1,0 +1,11 @@
+- [ ] Attending.io event page (you can set a cap on attendees)
+- [ ] Send to internal listservs (fall14, sfpc_school,space@orbitalnyc.com)
+- [ ] Send to SFPC mailing list (through Dreamhost)
+- [ ] Beer (delivery or borrow a cart)
+- [ ] Wine (Trader Joes)
+- [ ] Cups
+- [ ] Bartender
+- [ ] Suggested donation sign (for drinks)
+- [ ] Bottle opener/corkscrew
+- [ ] Test Projector + Audio with all presenters
+- [ ] Test video camera
