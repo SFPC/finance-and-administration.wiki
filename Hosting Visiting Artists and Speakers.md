@@ -1,3 +1,3 @@
 - [ ] Collect name and address for [[Writing Checks]]
-- [ ] lunch or food
-- [ ] check a/v
+- [ ] Check on dietary restrictions for getting lunch or other food
+- [ ] Set up A/V as needed
