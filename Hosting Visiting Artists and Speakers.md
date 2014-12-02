@@ -1,2 +1,3 @@
-- [ ] check
+- [ ] Collect name and address for [[Writing Checks]]
 - [ ] lunch or food
+- [ ] check a/v
