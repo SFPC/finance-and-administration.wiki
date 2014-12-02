@@ -9,16 +9,16 @@
 9. Save files in /finance-and-administration/140121-140525/data/as-exported, with separate folders for /pdf and /xls
 10. Repeat steps 2 - 9 for two additional reports titled "Profit and Loss Detail" and "Expenses by Vendor Summary." If the Vendor Summary seems to be missing transactions, you may have to go back through the Profit and Loss Detail in QuickBooks and manually make sure all imported transactions have been assigned a vendor.
 11. Create a new Google Sheets document with the following 11 pages. The letters R, F, and C stand for Raw data, Formatted data, and Chart, respectively:
-- R: Profit and Loss
-- R: Profit and Loss Detail
-- F: Expense by Category
-- G: Expense by Category
-- F: Visitors
-- F: Salaries
-- F: Subcontractors by Category
-- C: Subcontractors by Category
-- R: Expenses by Vendor Summary
-- F: Expenses by Vendor Summary
-- C: Expenses by Vendor Summary
+  - R: Profit and Loss
+  - R: Profit and Loss Detail
+  - F: Expense by Category
+  - G: Expense by Category
+  - F: Visitors
+  - F: Salaries
+  - F: Subcontractors by Category
+  - C: Subcontractors by Category
+  - R: Expenses by Vendor Summary
+  - F: Expenses by Vendor Summary
+  - C: Expenses by Vendor Summary
 12. Import .xls files downloaded from QuickBooks into the three "R" sheets.
 13. For each "F" sheet, copy-and-paste relevant data from the associated R sheets and then strip formatting, relabel categories for understandability, and relayout as needed in order for Docs to generate a chart.
