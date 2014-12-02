@@ -1,0 +1,1 @@
+:sparkles: ‟To radical openness and generosity.” :sparkles:
