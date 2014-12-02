@@ -1,4 +1,5 @@
 - [ ] Attending.io event page (you can set a cap on attendees)
+- [ ] Eventbrite page (if ticketed)
 - [ ] Send to internal listservs (fall14, sfpc_school,space@orbitalnyc.com)
 - [ ] Send to SFPC mailing list (through Dreamhost)
 - [ ] Beer (delivery or borrow a cart)
