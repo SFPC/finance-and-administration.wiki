@@ -1,3 +1,8 @@
+1. Collect information
+2. Print the check from Xero
+3. Get it signed by a partner
+4. Hand it off or mail it
+
 To produce a check we need need
 
 - [ ] legal name
