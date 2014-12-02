@@ -5,6 +5,7 @@
 
 To produce a check we need need
 
+- [ ] email
 - [ ] legal name
 - [ ] mailing address
 - [ ] amount
