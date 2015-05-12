@@ -20,3 +20,7 @@
 - [[Lots of eyes made our documents, people, and processes better]]
 - [[A look at the risks, benefits, and tradeoffs of obfuscated data]]
 - [[Future concerns]]
+
+### On growth
+
+- [[Time accrues]]
