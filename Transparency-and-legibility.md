@@ -1,8 +1,6 @@
 Transparency...accomplished! Just kidding. One comment I saw over-and-over in your survey comments (stay tuned for those in a separate thread) was that transparency does not equal legibility. Put another way: just because you were all shared on my Google Spreadsheets doesn’t mean that I’m doing an adequate job telling the story of what’s going on with your money. That’s exactly right.
 
-Ways in Which Things are Complicated
-
-Here’s just a few examples of how:
+Here’s just a few examples of Ways in Which Things are Complicated:
 
 - **Multiple payment methods**: We accepted money in the form of checks, PayPal, Quickpay, wire transfers, and cash. This complicates reporting considerably. If cash is spent before it is deposited it doesn’t show up on the books. Also, payments from Paypal were sometimes lumped together into big transfers from a Paypal balance to our account. Bookkeeping often takes some forensics between the websites of multiple financial institutions, so I went through Paypal matching everything up and double-checking to split these into individual students’ payment records in QuickBooks. Additionally, different payment methods take out different fees. We decided to eat all fees and consider payments round, so whether your payment method charged us $5 or $15 on a $500 payment we considered you squared away.
 - **Cash purchases made with cash income**: On one occasion we used a student’s cash payment to buy our projector from a Craigslist seller without first depositing it. This is legit but it doesn’t show up on the books. In the future I’m reccomending that we run everything through the account, just for seamless recordkeeping, though it can create delays and increase administrative overhead.
