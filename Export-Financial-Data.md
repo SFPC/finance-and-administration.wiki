@@ -1,3 +1,5 @@
+## From Quickbooks (deprecated)
+
 1. Log into QuickBooks Online
 2. Go to Reports tab
 3. Enter "Profit and Loss" in "Go to Report" search box
