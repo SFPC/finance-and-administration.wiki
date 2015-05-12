@@ -5,3 +5,5 @@
 - [[Run an event]]
 - [[Share meeting notes]]
 - [[Write checks]]
+
+### On Transparency
