@@ -1,4 +1,4 @@
-To explain taxes I have to jump back in time to our incorporation. I touched briefly on this in our first report  when explaining what it means to spend money on "Legal and Professional Services," but I didn’t get to spell it out entirely. On September 20th, 2013 I put in an order for the "Essential LLC Package" with The Company Corporation, which was recommended by Zach. The total amount came out to $1750.12, and it breaks down as follows:
+On September 20th, 2013 I put in an order for the "Essential LLC Package" with The Company Corporation, which was recommended by Zach. The total amount came out to $1750.12, and it breaks down as follows:
 
 | Item | Cost |
 | ---- | ---- |
