@@ -1,11 +1,11 @@
 ### How do I…
 
 - [[READ FIRST: About this section]]
+- [[Write checks]]
 - [[Export financial data]]
 - [[Host visiting artists and speakers]]
 - [[Run an event]]
 - [[Share meeting notes]]
-- [[Write checks]]
 - [[Form an LLC]]
 - [[Budget]]
 - [[Fundraise]]
