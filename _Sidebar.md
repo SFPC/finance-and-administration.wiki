@@ -7,3 +7,10 @@
 - [[Write checks]]
 
 ### On Transparency
+
+- [[Why transparency?]]
+- [[Transparency doesn't exist]]
+- [[Take it slow. Ask for permission. Be upfront.]]
+- [[Transparency takes time. A lot of time.]]
+- [[A look at the risks, benefits, and tradeoffs of obfuscated data]]
+- [[Future concerns]]
