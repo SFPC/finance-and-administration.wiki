@@ -14,6 +14,7 @@
 
 - [[Why transparency?]]
 - [[Transparency doesn't exist]]
+- [[Transparency and legibility]]
 - [[Take it slow. Ask for permission. Be upfront.]]
 - [[Transparency takes time. A lot of time.]]
 - [[Lots of eyes made our documents, people, and processes better]]
