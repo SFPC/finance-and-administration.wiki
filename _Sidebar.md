@@ -6,11 +6,12 @@
 - [[Share meeting notes]]
 - [[Write checks]]
 
-### On Transparency
+### On transparency
 
 - [[Why transparency?]]
 - [[Transparency doesn't exist]]
 - [[Take it slow. Ask for permission. Be upfront.]]
 - [[Transparency takes time. A lot of time.]]
+- [[Lots of eyes made our documents, people, and processes better]]
 - [[A look at the risks, benefits, and tradeoffs of obfuscated data]]
 - [[Future concerns]]
