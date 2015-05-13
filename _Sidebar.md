@@ -1,6 +1,6 @@
 ### How do I…
 
-- [[READ FIRST: About this section]]
+- [[READ FIRST: About this section]] (A.K.A. Your Mileage May Vary)
 - [[Share meeting notes]]
 - [[Write checks]]
 - [[Reconcile expenses]]
